@@ -1,10 +1,10 @@
+
 ### Hi, I'm Yu Xiong 👋
 
-1st-year FinTech undergraduate at **Chengdu University** and **Lead of the CDU AI Association**.  
-I explore and build lightweight AI tools, browser extensions, and automated workflows with the help of AI.
+1st-year FinTech undergraduate at **Chengdu University** and **Lead of the CDU AI Association**.
+I build lightweight AI tools, Chrome extensions, and automated web workflows—turning ideas into working, deployed products fast.
 
-> **Honest Note:** I'm still a coding beginner — without AI, I can barely write code from scratch yet. Most of the code in the projects below was generated with **AI coding tools**, while I focused on the ideas, product flow, testing, and deployment. I'm gradually learning **Python** and coding basics step by step.
-
+> **How I Build:** I work as an **AI-native builder**, pairing modern AI coding agents with hands-on product design, API integration, testing, and deployment to ship clean MVPs quickly. Alongside shipping real projects, I'm actively strengthening my core **Python, JavaScript, and Web architecture** fundamentals every day.
 #### 🚀 What I'm Building (AI-Assisted)
 - **[PromptBox](https://github.com/xiong666yu-ui/promptbox)** — A local-first `/` slash-command prompt manager for **Gemini, ChatGPT & Claude** (Chrome Extension MV3 + Cloudflare Workers). [Website](https://xiong666yu-ui.github.io/promptbox/)
 - **UPlan (University Planning Agent)** — Python & FastAPI AI tool generating ~25-page personalized academic & career roadmaps, serving local education partners.
