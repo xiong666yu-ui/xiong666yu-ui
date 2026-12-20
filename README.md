@@ -18,5 +18,5 @@ I build lightweight AI tools, hardware prototypes, and web apps—focused on shi
 - **Exploring:** `Quantitative Finance` · `AI Agents` · `Hardware + AI`
 
 ### 📫 Connect
-- X (Twitter): [@yubuilds](https://x.com/yubuilds)
+- X (Twitter): [@yuxiongbuilds](https://x.com/yuxiongbuilds)
 - Email: `xiong666yu@gmail.com`
